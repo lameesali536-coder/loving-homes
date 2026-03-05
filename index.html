@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Loving Homes</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الشريط الجانبي -->
+    <div class="sidebar">
+        <a href="#">صفحة غير منطقية</a>
+        <a href="#">بيانات تجريبية</a>
+        <a href="#">محتوى غير مناسب</a>
+    </div>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="main">
+
+        <header>
+            <h1>🏡 LOVING HOMES</h1>
+            <button class="zoom-btn" onclick="zoomPage()">تكبير / تصغير</button>
+            <header>
+    <div class="header-container">
+        <div class="logo-text">Loving Homes</div>
+    </div>
+    <button onclick="zoomPage()" class="zoom-btn">تكبير / تصغير</button>
+</header>
+        </header>
+
+        <section class="content">
+            <div class="card">
+                <img src="house1.jpg" alt="منزل فاخر">
+                <p>منزل فاخر</p>
+            </div>
+
+            <div class="card">
+                <img src="house2.jpg" alt="غرفة معيشة">
+                <p>غرفة معيشة عصرية</p>
+            </div>
+
+            <div class="card">
+                <img src="house3.jpg" alt="حديقة منزل">
+                <p>حديقة جميلة</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 Loving Homes</p>
+            <p>الهاتف: +962-777-123-456</p>
+            <p>البريد: info@lovinghomes.com</p>
+        </footer>
+
+    </div>
+
+    <script>
+        let scale = 1;
+        function zoomPage() {
+            scale += 0.1;
+            if (scale >= 2) {
+                scale = 0.5;
+            }
+            document.body.style.transform = "scale(" + scale + ")";
+            document.body.style.transformOrigin = "top right";
+        }
+    </script>
+
+</body>
+</html>

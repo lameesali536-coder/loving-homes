@@ -1,0 +1,84 @@
+/* ===== عام ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    direction: rtl;
+    background-color: #f4f6f8;
+}
+
+/* ===== الهيدر ===== */
+header {
+    background-color: #0a3d62;
+    color: white;
+    padding: 15px 20px;
+}
+
+/* ===== القائمة ===== */
+nav {
+    display: flex;
+    justify-content: center; /* لجعل الصفحات في الوسط */
+    gap: 20px; /* مسافة بين الروابط */
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #1e5f74;
+    border-radius: 5px;
+}
+
+/* ===== شعار الموقع ===== */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* في الوسط */
+    gap: 8px;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* ===== معلومات التواصل ===== */
+.contact-info {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* ===== نموذج الحجز ===== */
+.booking-form {
+    display: flex;
+    flex-direction: column; /* الحقول تحت بعض */
+    gap: 12px;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.booking-form input, 
+.booking-form select, 
+.booking-form button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* ===== الفوتر ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #0a3d62;
+    color: white;
+    margin-top: 20px;
+}

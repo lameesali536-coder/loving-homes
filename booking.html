@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>صفحة الحجز</title>
+<link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+<header>
+<h1>Loving Homes</h1>
+
+<nav>
+<a href="index.html">الرئيسية</a>
+<a href="booking.html">الحجز</a>
+<a href="#">العقارات</a>
+<a href="#">الخدمات</a>
+<a href="#">فندق الكلاب</a>
+<a href="#">العروض</a>
+<a href="#">من نحن</a>
+<a href="#">اتصل بنا</a>
+</nav>
+
+</header>
+<header>
+  <div class="header-container">
+    <div class="logo-text">🏡 Loving Homes</div>
+  </div>
+  <button onclick="zoomPage()" class="zoom-btn">تكبير / تصغير</button>
+</header>
+<div class="middle-nav">
+<a href="#">حجز سريع</a>
+<a href="#">تفاصيل الإقامة</a>
+<a href="#">خدمات إضافية</a>
+</div>
+
+<div class="form-container">
+<h2>نموذج الحجز</h2>
+
+<form id="bookingForm">
+
+<input type="text" id="name" placeholder="الاسم الكامل">
+
+<input type="text" id="email" placeholder="البريد الإلكتروني">
+
+<input type="text" id="phone" placeholder="رقم الهاتف">
+
+<select id="service">
+<option value="">اختر الخدمة</option>
+<option>إقامة فاخرة</option>
+<option>شقة مفروشة</option>
+<option>فندق الكلاب</option>
+</select>
+
+<button type="submit">تأكيد الحجز</button>
+
+<p id="message"></p>
+
+</form>
+</div>
+
+<footer>
+الهاتف: 0777123456 | info@lovinghomes.com
+</footer>
+
+<script src="booking.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color:#f4f6f9;
+}
+
+/* ===== الهدر ===== */
+header{
+    background-color:#1e3d59;
+    color:white;
+    padding:15px 0;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    float:right;
+}
+
+nav{
+    float:left;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    font-size:15px;
+}
+
+nav a:hover{
+    color:#f5a623;
+}
+
+.clear{
+    clear:both;
+}
+
+/* ===== عنوان الصفحة ===== */
+.page-title{
+    background-color:#f5a623;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:26px;
+    font-weight:bold;
+}
+
+/* ===== قسم العقارات ===== */
+.properties{
+    padding:50px 0;
+}
+
+.property-card{
+    width:30%;
+    background:white;
+    display:inline-block;
+    margin:1.5%;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    overflow:hidden;
+    vertical-align:top;
+    transition:0.3s;
+}
+
+.property-card:hover{
+    transform:scale(1.05);
+}
+
+.property-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.property-info{
+    padding:15px;
+}
+
+.property-info h3{
+    margin:0 0 10px;
+    color:#1e3d59;
+}
+
+.property-info p{
+    color:#555;
+}
+
+.price{
+    color:#f5a623;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* ===== زر ===== */
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 15px;
+    background:#1e3d59;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#f5a623;
+}
+
+/* ===== الفوتر ===== */
+footer{
+    background-color:#1e3d59;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* ===== قسم من نحن ===== */
+.about{
+    padding:50px 0;
+    line-height:1.8;
+}
+
+.about-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about h2{
+    color:#1e3d59;
+    margin-bottom:15px;
+}
+
+.about p{
+    color:#555;
+    margin-bottom:15px;
+}
+
+.about img{
+    width:100%;
+    border-radius:10px;
+    margin-top:20px;
+}

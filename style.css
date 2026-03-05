@@ -1,0 +1,307 @@
+/* ===== إعدادات عامة ===== */
+body {
+    margin: 0;
+    display: flex;
+    direction: rtl;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* ===== الشريط الجانبي ===== */
+.sidebar {
+    width: 240px;
+    background: linear-gradient(to bottom, #e3f2fd, #bbdefb);
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    margin-bottom: 12px;
+    text-decoration: none;
+    background-color: white;
+    color: #0d47a1;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #0d47a1;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* ===== المحتوى الرئيسي ===== */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== الهدر ===== */
+header {
+    background: linear-gradient(to left, #0d47a1, #1976d2);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    position: relative;
+}
+
+/* شعار الموقع */
+.logo-text {
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* زر التكبير */
+.zoom-btn {
+    position: absolute;
+    left: 20px;
+    top: 30px;
+    background-color: #ff9800;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.zoom-btn:hover {
+    background-color: #e65100;
+}
+
+/* ===== المحتوى (الصور) ===== */
+.content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card p {
+    padding: 15px;
+    font-weight: bold;
+    color: #1976d2;
+}
+
+/* ===== الفوتر ===== */
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+/* ===== عدم التوافق على الهاتف (كما طلبتي) ===== */
+@media (max-width: 768px) {
+    body {
+        width: 1300px;  /* يخلي الصفحة أعرض من شاشة الهاتف */
+    }
+}
+
+/* ===== قسم الخدمات ===== */
+.services{
+    padding:50px 0;
+    text-align:center;
+}
+
+.service-card{
+    width:30%;
+    background:white;
+    display:inline-block;
+    margin:1.5%;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    vertical-align:top;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:scale(1.05);
+}
+
+.service-card h3{
+    color:#1e3d59;
+    margin-bottom:10px;
+}
+
+.service-card p{
+    color:#555;
+    margin-bottom:15px;
+}
+
+.service-price{
+    color:#f5a623;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.book-btn{
+    display:inline-block;
+    padding:8px 15px;
+    background:#1e3d59;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.book-btn:hover{
+    background:#f5a623;
+}
+
+/* ===== قسم الأسعار ===== */
+.pricing{
+    padding:50px 0;
+    text-align:center;
+}
+
+.price-card{
+    width:30%;
+    background:white;
+    display:inline-block;
+    margin:1.5%;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    vertical-align:top;
+    transition:0.3s;
+}
+
+.price-card:hover{
+    transform:scale(1.05);
+}
+
+.price-card h3{
+    color:#1e3d59;
+    margin-bottom:15px;
+}
+
+.price-amount{
+    font-size:24px;
+    color:#f5a623;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.price-card ul{
+    list-style:none;
+    padding:0;
+    color:#555;
+    margin-bottom:20px;
+}
+
+.price-card ul li{
+    margin:8px 0;
+}
+
+.price-btn{
+    display:inline-block;
+    padding:8px 15px;
+    background:#1e3d59;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.price-btn:hover{
+    background:#f5a623;
+}
+
+/* ===== قسم الأسئلة الشائعة ===== */
+.faq{
+    padding:50px 0;
+}
+
+.faq-box{
+    background:white;
+    margin-bottom:20px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.faq-box h3{
+    color:#1e3d59;
+    margin-bottom:10px;
+}
+
+.faq-box p{
+    color:#555;
+    line-height:1.7;
+}
+
+/* ===== صفحة تواصل معنا ===== */
+.contact{
+    padding:50px 0;
+}
+
+.contact-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contact-box label{
+    display:block;
+    margin-bottom:5px;
+    color:#1e3d59;
+    font-weight:bold;
+}
+
+.contact-box input,
+.contact-box textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-family:Arial;
+}
+
+.contact-box textarea{
+    resize:none;
+    height:120px;
+}
+
+.contact-btn{
+    background:#1e3d59;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact-btn:hover{
+    background:#f5a623;
+}
